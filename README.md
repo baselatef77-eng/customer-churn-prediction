@@ -8,13 +8,12 @@ An end-to-end machine learning project and interactive Streamlit web application
 
 ## Live Demo
 
-- **Streamlit Cloud App:** *(Update this URL after deploying `app.py` to Streamlit Cloud)*
-
+- **Streamlit Cloud App:** 
 ---
 
 ## Author
 
-- **Basel Atef El-Wan** — Sole Developer (Data Science, ML Engineering, Web App, Testing & Documentation)
+- **Basel Atef alwani kareem** — Sole Developer (Data Science, ML Engineering, Web App, Testing & Documentation)
 - Full ownership breakdown: see [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 ---
@@ -161,4 +160,4 @@ drivers = explain_prediction(record, top_k=5)
 
 ## License & Attribution
 
-Created by **Basel Atef El-Wan** for the Route AI/ML Final Project 3.3. Dataset attribution belongs to IBM Sample Data Sets (published on Kaggle by `blastchar`).
+Created by **Basel Atef alwani kareem** for the Route AI/ML Final Project 3.3. Dataset attribution belongs to IBM Sample Data Sets (published on Kaggle by `blastchar`).
