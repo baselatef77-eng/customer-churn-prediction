@@ -1,0 +1,191 @@
+{
+  "model_name": "Tuned XGBoost",
+  "imbalance_strategy": "OOF probability threshold tuning",
+  "best_params": {
+    "model__subsample": 0.75,
+    "model__scale_pos_weight": 1.0,
+    "model__reg_lambda": 3.0,
+    "model__n_estimators": 150,
+    "model__max_depth": 2,
+    "model__learning_rate": 0.08,
+    "model__colsample_bytree": 1.0
+  },
+  "threshold": 0.34,
+  "test_metrics": {
+    "accuracy": 0.7757,
+    "precision": 0.5589,
+    "recall": 0.7353,
+    "f1": 0.6351,
+    "roc_auc": 0.8469,
+    "pr_auc": 0.666
+  },
+  "test_metrics_default_050": {
+    "accuracy": 0.8062,
+    "precision": 0.6735,
+    "recall": 0.5241,
+    "f1": 0.5895,
+    "roc_auc": 0.8469,
+    "pr_auc": 0.666
+  },
+  "baseline_logreg_metrics": {
+    "accuracy": 0.7991,
+    "precision": 0.6532,
+    "recall": 0.5187,
+    "f1": 0.5782,
+    "roc_auc": 0.8422,
+    "pr_auc": 0.6367
+  },
+  "dummy_baseline_accuracy": 0.7346,
+  "cv_roc_auc_mean": 0.8502,
+  "cv_roc_auc_std": 0.0111,
+  "cv_f1_mean": 0.5893,
+  "cv_results": [
+    {
+      "Model": "XGBoost (scale_pos_weight)",
+      "Imbalance Strategy": "Class Weights",
+      "ROC-AUC (mean)": 0.8461,
+      "ROC-AUC (std)": 0.0102,
+      "PR-AUC (mean)": 0.6647,
+      "F1 (mean)": 0.6315,
+      "Recall (mean)": 0.7806,
+      "Precision (mean)": 0.5304
+    },
+    {
+      "Model": "RandomForest (class_weight=balanced)",
+      "Imbalance Strategy": "Class Weights",
+      "ROC-AUC (mean)": 0.846,
+      "ROC-AUC (std)": 0.0099,
+      "PR-AUC (mean)": 0.66,
+      "F1 (mean)": 0.6314,
+      "Recall (mean)": 0.7264,
+      "Precision (mean)": 0.5586
+    },
+    {
+      "Model": "LogReg (Baseline, unweighted)",
+      "Imbalance Strategy": "None",
+      "ROC-AUC (mean)": 0.8459,
+      "ROC-AUC (std)": 0.0114,
+      "PR-AUC (mean)": 0.663,
+      "F1 (mean)": 0.5927,
+      "Recall (mean)": 0.5351,
+      "Precision (mean)": 0.6658
+    },
+    {
+      "Model": "LogReg (class_weight=balanced)",
+      "Imbalance Strategy": "Class Weights",
+      "ROC-AUC (mean)": 0.8457,
+      "ROC-AUC (std)": 0.0112,
+      "PR-AUC (mean)": 0.6621,
+      "F1 (mean)": 0.6277,
+      "Recall (mean)": 0.796,
+      "Precision (mean)": 0.5183
+    },
+    {
+      "Model": "XGBoost + SMOTE",
+      "Imbalance Strategy": "SMOTE (in-fold)",
+      "ROC-AUC (mean)": 0.8455,
+      "ROC-AUC (std)": 0.01,
+      "PR-AUC (mean)": 0.6594,
+      "F1 (mean)": 0.6219,
+      "Recall (mean)": 0.6381,
+      "Precision (mean)": 0.6074
+    },
+    {
+      "Model": "HistGradientBoosting (balanced)",
+      "Imbalance Strategy": "Class Weights",
+      "ROC-AUC (mean)": 0.8449,
+      "ROC-AUC (std)": 0.0086,
+      "PR-AUC (mean)": 0.6615,
+      "F1 (mean)": 0.6361,
+      "Recall (mean)": 0.7679,
+      "Precision (mean)": 0.543
+    },
+    {
+      "Model": "LogReg + SMOTE",
+      "Imbalance Strategy": "SMOTE (in-fold)",
+      "ROC-AUC (mean)": 0.844,
+      "ROC-AUC (std)": 0.0114,
+      "PR-AUC (mean)": 0.6604,
+      "F1 (mean)": 0.629,
+      "Recall (mean)": 0.786,
+      "Precision (mean)": 0.5245
+    },
+    {
+      "Model": "RandomForest + SMOTE",
+      "Imbalance Strategy": "SMOTE (in-fold)",
+      "ROC-AUC (mean)": 0.843,
+      "ROC-AUC (std)": 0.0078,
+      "PR-AUC (mean)": 0.6533,
+      "F1 (mean)": 0.6267,
+      "Recall (mean)": 0.6863,
+      "Precision (mean)": 0.5772
+    },
+    {
+      "Model": "HistGradientBoosting + SMOTE",
+      "Imbalance Strategy": "SMOTE (in-fold)",
+      "ROC-AUC (mean)": 0.8427,
+      "ROC-AUC (std)": 0.0093,
+      "PR-AUC (mean)": 0.6555,
+      "F1 (mean)": 0.6116,
+      "Recall (mean)": 0.6147,
+      "Precision (mean)": 0.6093
+    }
+  ],
+  "training_rows": 5634,
+  "test_rows": 1409,
+  "feature_columns": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "engineered_features": [
+    "avg_monthly_spend",
+    "num_services",
+    "is_auto_pay",
+    "tenure_group"
+  ],
+  "feature_baselines": {
+    "gender": "Male",
+    "SeniorCitizen": 0.0,
+    "Partner": "No",
+    "Dependents": "No",
+    "tenure": 29.0,
+    "PhoneService": "Yes",
+    "MultipleLines": "No",
+    "InternetService": "Fiber optic",
+    "OnlineSecurity": "No",
+    "OnlineBackup": "No",
+    "DeviceProtection": "No",
+    "TechSupport": "No",
+    "StreamingTV": "No",
+    "StreamingMovies": "No",
+    "Contract": "Month-to-month",
+    "PaperlessBilling": "Yes",
+    "PaymentMethod": "Electronic check",
+    "MonthlyCharges": 70.5,
+    "TotalCharges": 1398.12
+  },
+  "python_version": "3.13.3",
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.4.4",
+  "pandas_version": "3.0.3",
+  "joblib_version": "1.5.3",
+  "xgboost_version": "3.2.0",
+  "trained_at": "2026-12-25T13:33:35.248906+00:00"
+}
