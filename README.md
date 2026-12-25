@@ -8,7 +8,7 @@ An end-to-end machine learning project and interactive Streamlit web application
 
 ## Live Demo
 
-- **Streamlit Cloud App:** 
+- **Streamlit Cloud App:**[DEMO](https://baselatef77-eng-customer-churn-prediction-app-ktvzmr.streamlit.app/)**
 ---
 
 ## Author
